@@ -32,12 +32,29 @@ focusing on solving complex challenges using Linux, containers, and cloud techno
 [![Linkedin Badge](https://raw.githubusercontent.com/OneideLuizSchneider/OneideLuizSchneider/master/assets/linkedin.png)](https://www.linkedin.com/in/oneideluizschneider)
 
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/OneideLuizSchneider/OneideLuizSchneider/master/assets/kubestronaut.png" width="150">
+  
+<img src="https://raw.githubusercontent.com/OneideLuizSchneider/OneideLuizSchneider/master/assets/kubernetes-cks-color.png" width="150">
+  
+<img src="https://raw.githubusercontent.com/OneideLuizSchneider/OneideLuizSchneider/master/assets/kubernetes-cka-color.png" width="150">
+
+<img src="https://raw.githubusercontent.com/OneideLuizSchneider/OneideLuizSchneider/master/assets/kubernetes-ckad-color.png" width="150">
+<br />
+<img src="https://raw.githubusercontent.com/OneideLuizSchneider/OneideLuizSchneider/master/assets/kubernetes-kcsa-color.png" width="130">
+
+<img src="https://raw.githubusercontent.com/OneideLuizSchneider/OneideLuizSchneider/master/assets/kubernetes-kcna-color2.png" width="130">
+
+</p>
+
+<!--
 <a href="https://certdirectory.io/profile/oneide-luiz-schneider?utm_source=github&utm_medium=readme">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/oneide-luiz-schneider.svg?style=card&theme=dark">
     <img alt="Oneide Luiz Schneider on CertDirectory" src="https://certdirectory.io/badge/oneide-luiz-schneider.svg?style=card">
   </picture>
 </a>
+-->
 
 <!--
 **OneideLuizSchneider/OneideLuizSchneider** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
